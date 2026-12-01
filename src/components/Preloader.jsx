@@ -45,11 +45,6 @@ export default function Preloader() {
           </p>
         </div>
 
-        {/* Subtle status loader */}
-        <span className="text-[10px] text-sky-light/55 uppercase tracking-widest font-mono pt-4 block">
-          Loading Engineering Systems...
-        </span>
-
       </div>
     </div>
   );
