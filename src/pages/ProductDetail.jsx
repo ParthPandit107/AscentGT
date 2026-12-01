@@ -173,43 +173,51 @@ I need technical details, quotation proposal, and delivery timeline.`;
           {/* Specifications */}
           <div className="lg:col-span-2 bg-light-surface border border-border p-6 rounded-sm shadow-xs space-y-4">
             <h3 className="font-headings text-xl font-bold text-text-dark border-b border-border pb-3">Technical Specifications</h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3">
-              {Object.entries(product.specs).map(([key, val]) => (
-                <div key={key} className="flex flex-col sm:flex-row sm:justify-between sm:items-center py-2.5 border-b border-border/40 text-xs gap-1 sm:gap-4">
-                  <span className="text-text-muted-light font-medium flex-shrink-0">{key}</span>
-                  <span className="text-text-dark font-bold text-left sm:text-right">{val}</span>
-                </div>
-              ))}
-            </div>
+            {product.specs && Object.keys(product.specs).length > 0 ? (
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-3">
+                {Object.entries(product.specs).map(([key, val]) => (
+                  <div key={key} className="flex flex-col sm:flex-row sm:justify-between sm:items-center py-2.5 border-b border-border/40 text-xs gap-1 sm:gap-4">
+                    <span className="text-text-muted-light font-medium flex-shrink-0">{key}</span>
+                    <span className="text-text-dark font-bold text-left sm:text-right">{val}</span>
+                  </div>
+                ))}
+              </div>
+            ) : (
+              <p className="text-xs text-text-muted-light">Contact our engineering team for full technical datasheet and pump curves.</p>
+            )}
           </div>
 
           {/* Features and Applications */}
           <div className="space-y-8">
             {/* Features */}
-            <div className="bg-light-surface border border-border p-6 rounded-sm shadow-xs space-y-3">
-              <h3 className="font-headings text-lg font-bold text-text-dark border-b border-border pb-2">Key Features</h3>
-              <ul className="space-y-2.5 text-xs text-text-muted-light">
-                {product.features.map((f, idx) => (
-                  <li key={idx} className="flex items-start gap-2">
-                    <CheckCircle2 size={14} className="text-green flex-shrink-0 mt-0.5" />
-                    <span>{f}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
+            {product.features && product.features.length > 0 && (
+              <div className="bg-light-surface border border-border p-6 rounded-sm shadow-xs space-y-3">
+                <h3 className="font-headings text-lg font-bold text-text-dark border-b border-border pb-2">Key Features</h3>
+                <ul className="space-y-2.5 text-xs text-text-muted-light">
+                  {product.features.map((f, idx) => (
+                    <li key={idx} className="flex items-start gap-2">
+                      <CheckCircle2 size={14} className="text-green flex-shrink-0 mt-0.5" />
+                      <span>{f}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
 
             {/* Applications */}
-            <div className="bg-light-surface border border-border p-6 rounded-sm shadow-xs space-y-3">
-              <h3 className="font-headings text-lg font-bold text-text-dark border-b border-border pb-2">Applications</h3>
-              <ul className="space-y-2 text-xs text-text-muted-light">
-                {product.applications.map((app, idx) => (
-                  <li key={idx} className="flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 bg-sky rounded-full flex-shrink-0"></span>
-                    <span>{app}</span>
-                  </li>
-                ))}
-              </ul>
-            </div>
+            {product.applications && product.applications.length > 0 && (
+              <div className="bg-light-surface border border-border p-6 rounded-sm shadow-xs space-y-3">
+                <h3 className="font-headings text-lg font-bold text-text-dark border-b border-border pb-2">Applications</h3>
+                <ul className="space-y-2 text-xs text-text-muted-light">
+                  {product.applications.map((app, idx) => (
+                    <li key={idx} className="flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 bg-sky rounded-full flex-shrink-0"></span>
+                      <span>{app}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
           </div>
         </div>
 
@@ -240,7 +248,9 @@ I need technical details, quotation proposal, and delivery timeline.`;
                   </div>
                   <div className="p-4 flex-1 flex flex-col justify-between">
                     <div className="space-y-1">
-                      <span className="text-[9px] font-bold text-sky uppercase tracking-wider">{p.brand}</span>
+                      <span className={`text-[9px] font-bold uppercase tracking-wider ${
+                        p.brand.includes('ABB') ? 'text-[#ff000f]' : p.brand.includes('Yaskawa') ? 'text-[#0056b9]' : p.brand.includes('KSB') ? 'text-[#12559e]' : 'text-[#08a806]'
+                      }`}>{p.brand}</span>
                       <h4 className="font-headings text-sm font-bold text-text-dark group-hover:text-sky-deep transition-colors line-clamp-1">
                         <Link to={`/products/${p.id}`}>{p.name}</Link>
                       </h4>
