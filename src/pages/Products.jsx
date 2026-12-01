@@ -435,12 +435,14 @@ Please send me technical specifications and quote details.`;
                     {/* Top OEM Tag & Category */}
                     <div className="bg-white border-b border-border/60 p-4 flex items-center justify-between">
                       <div className="flex items-center gap-1.5 flex-wrap">
-                        <span className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-xs ${
+                        <span className={`text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-xs border ${
                           product.brand.includes('ABB') 
-                            ? 'bg-red-50 text-red-600 border border-red-200' 
+                            ? 'bg-[#ff000f]/10 text-[#ff000f] border-[#ff000f]/30' 
+                            : product.brand.includes('Yaskawa')
+                            ? 'bg-[#0056b9]/10 text-[#0056b9] border-[#0056b9]/30'
                             : product.brand.includes('KSB')
-                            ? 'bg-blue-50 text-blue-600 border border-blue-200'
-                            : 'bg-emerald-50 text-emerald-700 border border-emerald-200'
+                            ? 'bg-[#12559e]/10 text-[#12559e] border-[#12559e]/30'
+                            : 'bg-[#08a806]/10 text-[#08a806] border-[#08a806]/30'
                         }`}>
                           {product.brand}
                         </span>

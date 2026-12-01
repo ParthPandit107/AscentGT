@@ -105,7 +105,7 @@ export default function Brands() {
               >
                 {/* Visual indicator stripe on the left */}
                 <div className={`absolute left-0 top-0 w-2 h-full ${
-                  brand.id === 'abb' ? 'bg-[#ff000f]' : brand.id === 'yaskawa' ? 'bg-[#003ea5]' : 'bg-[#0e6d95]'
+                  brand.id === 'abb' ? 'bg-[#ff000f]' : brand.id === 'yaskawa' ? 'bg-[#0056b9]' : 'bg-[#12559e]'
                 }`}></div>
 
                 {/* Left col: Logo, Role, Website Link */}

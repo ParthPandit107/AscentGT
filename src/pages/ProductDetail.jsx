@@ -90,7 +90,13 @@ I need technical details, quotation proposal, and delivery timeline.`;
             <div className="space-y-2">
               <div className="flex items-center gap-2 flex-wrap">
                 <span className={`text-[10px] font-bold text-white px-2.5 py-0.5 uppercase tracking-wider rounded-sm ${
-                  product.brand === 'ABB' ? 'bg-red-600' : product.brand === 'KSB' ? 'bg-[#003ea5]' : product.brand === 'Yaskawa' ? 'bg-green' : 'bg-dark-bg'
+                  product.brand === 'ABB'
+                    ? 'bg-[#ff000f]'
+                    : product.brand === 'KSB'
+                    ? 'bg-[#12559e]'
+                    : product.brand === 'Yaskawa'
+                    ? 'bg-[#0056b9]'
+                    : 'bg-[#08a806]'
                 }`}>
                   {product.brand}
                 </span>

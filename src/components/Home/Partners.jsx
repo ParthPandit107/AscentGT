@@ -24,12 +24,12 @@ export default function Partners() {
         <div className="w-full lg:flex-1 bg-light-surface border border-sky-light/80 flex flex-col overflow-hidden shadow-2xs hover:shadow-md transition-shadow">
           <div className="relative bg-white h-[140px] flex items-center justify-center p-6 border-b border-border/60">
             <img src={abbLogo} alt="ABB Logo" className="max-h-16 w-auto object-contain" />
-            <div className="absolute top-3 right-3 bg-red-600 text-white px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded-xs">
+            <div className="absolute top-3 right-3 bg-[#ff000f] text-white px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded-xs">
               Partner
             </div>
           </div>
           <div className="flex flex-col flex-1 p-6 sm:p-7">
-            <span className="font-body text-red-600 uppercase tracking-widest mb-2 font-bold text-[10px]">
+            <span className="font-body text-[#ff000f] uppercase tracking-widest mb-2 font-bold text-[10px]">
               IE4 &amp; IE5 Electric Motors
             </span>
             <p className="font-body text-text-muted-light mb-5 text-xs sm:text-[13px] leading-relaxed">
@@ -51,12 +51,12 @@ export default function Partners() {
         <div className="w-full lg:flex-1 bg-light-surface border border-sky-light/80 flex flex-col overflow-hidden shadow-2xs hover:shadow-md transition-shadow">
           <div className="relative bg-white h-[140px] flex items-center justify-center p-6 border-b border-border/60">
             <img src={yaskawaLogo} alt="Yaskawa Logo" className="max-h-14 w-auto object-contain" />
-            <div className="absolute top-3 right-3 bg-[#003ea5] text-white px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded-xs">
+            <div className="absolute top-3 right-3 bg-[#0056b9] text-white px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded-xs">
               Partner
             </div>
           </div>
           <div className="flex flex-col flex-1 p-6 sm:p-7">
-            <span className="font-body text-[#003ea5] uppercase tracking-widest mb-2 font-bold text-[10px]">
+            <span className="font-body text-[#0056b9] uppercase tracking-widest mb-2 font-bold text-[10px]">
               Variable Frequency Drives (VFD)
             </span>
             <p className="font-body text-text-muted-light mb-5 text-xs sm:text-[13px] leading-relaxed">
@@ -78,12 +78,12 @@ export default function Partners() {
         <div className="w-full lg:flex-1 bg-light-surface border border-sky-light/80 flex flex-col overflow-hidden shadow-2xs hover:shadow-md transition-shadow">
           <div className="relative bg-white h-[140px] flex items-center justify-center p-6 border-b border-border/60">
             <img src={ksbLogo} alt="KSB Logo" className="max-h-14 w-auto object-contain" />
-            <div className="absolute top-3 right-3 bg-[#0e6d95] text-white px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded-xs">
+            <div className="absolute top-3 right-3 bg-[#12559e] text-white px-2.5 py-0.5 text-[9px] font-bold uppercase tracking-wider rounded-xs">
               Partner
             </div>
           </div>
           <div className="flex flex-col flex-1 p-6 sm:p-7">
-            <span className="font-body text-[#0e6d95] uppercase tracking-widest mb-2 font-bold text-[10px]">
+            <span className="font-body text-[#12559e] uppercase tracking-widest mb-2 font-bold text-[10px]">
               Application-Focused Pumping Systems
             </span>
             <p className="font-body text-text-muted-light mb-5 text-xs sm:text-[13px] leading-relaxed">
