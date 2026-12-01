@@ -73,7 +73,10 @@ export default function About() {
           <p className="text-xs sm:text-sm text-green-bright font-semibold tracking-wider uppercase">
             Formerly known as Ascent Control Systems
           </p>
-          <p className="text-sm sm:text-base text-sky-light/85 max-w-2xl mx-auto leading-relaxed pt-2">
+          <p className="text-sm sm:text-base italic font-semibold text-[#84cc16] tracking-wide">
+            Committed to Excel Together
+          </p>
+          <p className="text-sm sm:text-base text-sky-light/85 max-w-2xl mx-auto leading-relaxed pt-1">
             Integrated engineering for drives, premium efficiency motors, and pumping systems.
           </p>
         </div>

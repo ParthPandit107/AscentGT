@@ -2,6 +2,7 @@ export const siteConfig = {
   name: "AGTPL",
   fullName: "ASCENT GREEN TECHNOLOGIES PVT. LTD.",
   formerName: "Formerly known as Ascent Control Systems",
+  companyTagline: "Committed to Excel Together",
   tagline: "ENERGY • AUTOMATION • SUSTAINABILITY",
   subTagline: "Integrated Drives • Premium Efficiency Motors • Pumping Systems",
   whatsappNumber: "+919891977727",

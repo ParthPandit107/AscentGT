@@ -15,7 +15,7 @@ export const products = [
   {
     id: "hv600",
     name: "HV600 HVAC&R Drive",
-    brand: "AGTPL / Partner Systems",
+    brand: "Yaskawa",
     category: "VFD / VSD",
     modelNumber: "HV600 Series",
     rating: "1.5 kW - 160 kW",
@@ -61,7 +61,7 @@ export const products = [
   {
     id: "u1000",
     name: "U1000 Low Harmonics VFD",
-    brand: "AGTPL / Partner Systems",
+    brand: "Yaskawa",
     category: "VFD / VSD",
     modelNumber: "U1000 Matrix Converter Series",
     rating: "3.7 kW - 400 kW",
@@ -107,7 +107,7 @@ export const products = [
   {
     id: "ga700",
     name: "GA700 - Advanced Vector Control & IoT Drive",
-    brand: "AGTPL / Partner Systems",
+    brand: "Yaskawa",
     category: "VFD / VSD",
     modelNumber: "GA700 Series",
     rating: "0.4 kW - 315 kW",
@@ -153,7 +153,7 @@ export const products = [
   {
     id: "ga500-pf",
     name: "GA500-P&F Drive",
-    brand: "AGTPL / Partner Systems",
+    brand: "Yaskawa",
     category: "VFD / VSD",
     modelNumber: "GA500-P&F Series",
     rating: "0.1 kW - 30 kW",
@@ -198,7 +198,7 @@ export const products = [
   {
     id: "varispeed-g7",
     name: "Varispeed G7 - 3 Level control method",
-    brand: "AGTPL / Partner Systems",
+    brand: "Yaskawa",
     category: "VFD / VSD",
     modelNumber: "Varispeed G7 Series",
     rating: "0.4 kW - 300 kW",

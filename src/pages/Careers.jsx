@@ -352,7 +352,7 @@ export default function Careers() {
               Your future starts here
             </p>
             <p className="font-headings text-base font-bold text-black tracking-wide">
-              Let's Grow Together. Let's Innovate Together.
+              Committed to Excel Together
             </p>
           </div>
         </section>

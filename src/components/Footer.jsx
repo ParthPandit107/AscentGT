@@ -39,6 +39,9 @@ export default function Footer({ onRequestQuote, isAuthenticated = false }) {
             <p className="text-xs text-sky-light/70 leading-relaxed max-w-md">
               Authorized partner for ABB, Yaskawa & KSB. Delivering advanced low-voltage electric motors, frequency drives, industrial automation systems, and high-performance pumps across India.
             </p>
+            <p className="text-xs font-semibold italic text-[#84cc16] tracking-wide">
+              {siteConfig.companyTagline}
+            </p>
             <div className="pt-2">
               <a
                 href={`https://wa.me/${siteConfig.whatsappNumber.replace(/[^0-9]/g, '')}`}
