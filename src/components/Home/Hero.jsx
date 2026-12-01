@@ -1,5 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
+import heroEarthImg from '../../assets/hero-green-earth.jpg';
 
 export default function Hero() {
   return (
@@ -7,8 +8,8 @@ export default function Hero() {
       <div className="absolute inset-0">
         <img
           style={{ aspectRatio: '16/9', objectFit: 'cover' }}
-          src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&q=80&w=1200"
-          alt="Industrial Automation Facility"
+          src={heroEarthImg}
+          alt="Green Technologies Earth - Energy, Automation & Sustainability"
           className="w-full h-full object-cover"
         />
       </div>
