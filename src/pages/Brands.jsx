@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
 import { useLocation, Link } from 'react-router-dom';
-import { ExternalLink, ChevronRight, Check } from 'lucide-react';
+import { ChevronRight, Check } from 'lucide-react';
 import { products } from '../data/products';
 import abbLogo from '../assets/brands/abb.png';
 import yaskawaLogo from '../assets/brands/yaskawa.png';
@@ -30,16 +30,15 @@ export default function Brands() {
       name: "YASKAWA",
       role: "Authorized Value Business Partner",
       logo: yaskawaLogo,
-      officialUrl: "https://yaskawaindia.in/products-details.php?slug=engineered-panel-solutions",
       overview: "YASKAWA is a global pioneer in variable frequency drives, servo motion control, and factory automation. As an authorized partner, AGTPL delivers Yaskawa's flagship industrial VFDs and engineered panel solutions, optimizing energy efficiency, process precision, and IoT connectivity across commercial and industrial infrastructure.",
       tagline: "Variable Frequency Drives (VFD / VSD) & Engineered Panels",
       offerings: [
-        { name: "HV600 - Dedicated HVAC&R Drive", url: "https://yaskawaindia.in/products-details.php?slug=hv600" },
-        { name: "U1000 - Low Harmonics Matrix VFD", url: "https://yaskawaindia.in/products-details.php?slug=u1000" },
-        { name: "GA700 - Advanced Vector Control & IoT Drive", url: "https://yaskawaindia.in/products-details.php?slug=ga700-advanced-vector-control-iot-drive" },
-        { name: "GA500 - Compact Precision & P&F Drive", url: "https://yaskawaindia.in/products-details.php?slug=ga500-pf" },
-        { name: "Varispeed G7 - 3-Level Control Method", url: "https://yaskawaindia.in/products-details.php?slug=varispeed-g7-3-level-control-method" },
-        { name: "Engineered Control Panel Solutions", url: "https://yaskawaindia.in/products-details.php?slug=engineered-panel-solutions" }
+        { name: "HV600 - Dedicated HVAC&R Drive" },
+        { name: "U1000 - Low Harmonics Matrix VFD" },
+        { name: "GA700 - Advanced Vector Control & IoT Drive" },
+        { name: "GA500 - Compact Precision & P&F Drive" },
+        { name: "Varispeed G7 - 3-Level Control Method" },
+        { name: "Engineered Control Panel Solutions" }
       ]
     },
     {
@@ -47,7 +46,6 @@ export default function Brands() {
       name: "ABB",
       role: "Authorized Value Business Partner",
       logo: abbLogo,
-      officialUrl: "https://new.abb.com/motors-generators",
       overview: "ABB is the global benchmark for electric motors and heavy industrial electrification. AGTPL delivers ABB's complete low-voltage industrial motor portfolio with premium IE4 and ultra-premium IE5 efficiency classes, engineered to endure the harshest process environments with minimal Total Cost of Ownership (TCO).",
       tagline: "IE4 & IE5 Efficiency | Low-Voltage Industrial Motors",
       offerings: [
@@ -64,7 +62,6 @@ export default function Brands() {
       name: "KSB",
       role: "Authorized Value Business Partner",
       logo: ksbLogo,
-      officialUrl: "https://www.ksb.com/en-in",
       overview: "KSB is a world-renowned leader in precision pumps, valves, and fluid engineering systems. AGTPL engineers matched pump-motor-drive packages and custom control panels for municipal water networks, high-rise building plumbing, fire safety, and industrial wastewater treatment.",
       tagline: "Application-Focused Fluid Handling & Pumping Systems",
       offerings: [
@@ -108,8 +105,8 @@ export default function Brands() {
                   brand.id === 'abb' ? 'bg-[#ff000f]' : brand.id === 'yaskawa' ? 'bg-[#0056b9]' : 'bg-[#12559e]'
                 }`}></div>
 
-                {/* Left col: Logo, Role, Website Link */}
-                <div className="space-y-6 flex flex-col justify-between">
+                {/* Left col: Logo, Role, Tagline */}
+                <div className="space-y-6 flex flex-col justify-center">
                   <div className="space-y-4">
                     {/* Actual Brand Logo Container */}
                     <div className="h-20 w-52 bg-white border border-border/80 p-3 rounded-sm flex items-center justify-center shadow-2xs">
@@ -124,18 +121,6 @@ export default function Brands() {
                       <h2 className="font-headings text-2xl font-bold text-text-dark">{brand.name} Solutions</h2>
                       <p className="text-xs font-semibold text-sky-deep">{brand.tagline}</p>
                     </div>
-                  </div>
-
-                  <div>
-                    <a
-                      href={brand.officialUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-sky-deep hover:text-green transition-colors"
-                    >
-                      Visit Official OEM Portal
-                      <ExternalLink size={14} />
-                    </a>
                   </div>
                 </div>
 
@@ -152,19 +137,7 @@ export default function Brands() {
                       {brand.offerings.map((off, oidx) => (
                         <li key={oidx} className="flex items-start gap-2">
                           <Check size={14} className="text-green flex-shrink-0 mt-0.5" />
-                          {off.url ? (
-                            <a
-                              href={off.url}
-                              target="_blank"
-                              rel="noopener noreferrer"
-                              className="text-text-dark hover:text-sky-deep font-medium underline-offset-2 hover:underline inline-flex items-center gap-1"
-                            >
-                              <span>{off.name}</span>
-                              <ExternalLink size={10} className="text-sky-deep" />
-                            </a>
-                          ) : (
-                            <span className="font-medium text-text-dark">{off.name}</span>
-                          )}
+                          <span className="font-medium text-text-dark">{off.name}</span>
                         </li>
                       ))}
                     </ul>
